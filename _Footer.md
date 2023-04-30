@@ -22,9 +22,9 @@ Contributions to the Players App are welcome and encouraged! If you find a bug, 
 
 
 ## Prerequisites
-GitHub
-IntelliJ 2022.2.2
-Git
+*GitHub
+*IntelliJ 2022.2.2
+*Git
 
 
 ## Built With 
