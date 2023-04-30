@@ -8,18 +8,32 @@ The code contains a set of functions that perform different operations such as a
 
 To get started with the players app you will need to first download IntelliJ, then copy the code from GitHub. Create new project in IntelliJ from version control paste the link for the code into the URL and create project. When it begins to build allow it time to download the necessary dependencies to be able to run correctly.
 
-## Prerequisites
 
+## Deploying 
+To run the Players App on your local machine, you will need to have IntelliJ Studio installed. Follow these steps to get started:
+
+*	Copy code link from repo.
+*	Go to IntelliJ and create new project from version control and past link into URL box.
+*	Download necessary dependencies then run.
+
+
+## Contributing 
+Contributions to the Players App are welcome and encouraged! If you find a bug, have a feature request, or would like to contribute code, please open an issue, or pull request on the GitHub repository.
+
+
+## Prerequisites
+GitHub
 IntelliJ 2022.2.2
 Git
 
-
-## Prerequisites
-IntelliJ 2022.2.2
 
 ## Built With 
 Koitlin
 
 ## Authors 
 Peter Woods
+
+
+
+
 
